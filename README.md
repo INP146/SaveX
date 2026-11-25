@@ -23,7 +23,7 @@
 </div>
 
 <p align="center">
-  <a href="docs/demo.md">
+  <a href="docs/demo/demo.md">
     <img src="docs/demo/01.png" alt="SaveX preview" width="280" />
   </a>
 </p>

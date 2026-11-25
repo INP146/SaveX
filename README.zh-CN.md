@@ -25,7 +25,7 @@
 ## 效果预览
 
 <p align="center">
-  <a href="docs/demo.md">
+  <a href="docs/demo/demo.md">
     <img src="docs/demo/01.png" alt="SaveX 效果预览" width="280" />
   </a>
 </p>
